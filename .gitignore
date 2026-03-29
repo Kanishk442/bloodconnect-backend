@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+deploy_env/
+
+# Environment variables
+.env
+
+# ML models
+*.h5
+
+# Database
+*.sql
+
+# OS junk
+.DS_Store
+Thumbs.db
