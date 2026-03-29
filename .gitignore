@@ -18,3 +18,15 @@ deploy_env/
 # OS junk
 .DS_Store
 Thumbs.db
+# ML models
+models/
+*.h5
+*.keras
+
+# uploads & test data
+uploads/
+test_samples/
+
+# training & testing files
+test_*.py
+train_*.py
